@@ -32,11 +32,17 @@
 
     git checkout <nome_do_branch>
 
-###  1.3 Voltar para master (dangerZone)
+###  1.3 Merge do branch para a master (dangerZone)
+
+    git checkout master
+    git merge nome_branch
+
+
+###  1.4 Voltar para master (dangerZone)
 
     git checkout master
 
-### 1.4 Deletar o branch
+### 1.5 Deletar o branch
 
    git branch -d <nome_do_branch> 
 
