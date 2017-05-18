@@ -2,5 +2,5 @@
 
 * **Média:** Valores e Parâmetros que não correspondentes mas que não impedem a execução de uma função.
 
-* **Baixa:**
+* **Baixa:** Erros de s
 
